@@ -43,7 +43,7 @@ streamlit run 05_Streamlit/streamlit_app.py
 
 ## 6. Database Configuration
 
-Refer to configuration_notes.txt for database access and configuration instructions.
+Refer to configuration_notes.txt on Moodle for database access and configuration instructions.
 
 ## 7. Project Report
 
