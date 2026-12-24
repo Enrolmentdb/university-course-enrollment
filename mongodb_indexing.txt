@@ -1,0 +1,14 @@
+MongoDB Indexing Strategy
+
+The course_feedback collection contains the following indexes:
+- _id_: Unique index for document identification.
+- course_id_1: Index on course_id for course-based queries.
+- reviews.student_id_1: Index on student IDs inside embedded reviews.
+- title_1: Index on course titles.
+
+The discussion_threads collection contains:
+- _id_: Unique index for document identification.
+- course_id_1_created_at_-1: Compound index for retrieving course discussions ordered by creation date.
+- student_id_1: Index for searching discussions by student.
+
+These indexes improve query efficiency by helping MongoDB locate relevant documents without scanning the entire collection.
